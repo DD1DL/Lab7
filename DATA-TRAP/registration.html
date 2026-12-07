@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Демонстрационная анкета Data Trap для оценки рисков раскрытия персональных данных.">
+  <meta name="keywords" content="демо анкета, цифровая безопасность, персональные данные, симулятор рисков">
+  <meta name="theme-color" content="#253b59">
+  <title>Демо-анкета — DATA TRAP</title>
+  <link rel="icon" href="favicon/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"><link rel="stylesheet" href="css/style.css">
+</head>
+<body class="form-page">
+<header class="site-header"><a class="brand" href="index.html"><span class="brand-mark"><i class="fa-solid fa-shield-halved"></i></span><span>DATA<span class="brand-light">TRAP</span></span></a><a class="header-link" href="index.html"><i class="fa-solid fa-arrow-left"></i> На главную</a></header>
+<main class="form-wrap page-width">
+  <div class="form-intro"><div class="eyebrow">ИНТЕРАКТИВНАЯ ДЕМО-АНКЕТА</div><h1>Ваш цифровой<br><span>след.</span></h1><p>Отметьте категории сведений, которые часто встречаются в пользовательских профилях. По вашему выбору симулятор составит краткий учебный отчёт.</p></div>
+  <form class="data-form" id="risk-form">
+    <div class="form-progress"><span>АНКЕТА / 01</span><span>Только категории данных</span></div>
+    <fieldset><legend>Какие данные вы готовы указать?</legend><p class="field-help">Можно выбрать несколько вариантов.</p>
+      <label class="choice"><input type="checkbox" name="data" value="name"><span class="fake-check"></span><span><b>Имя и фамилия</b><small>Например, для профиля пользователя</small></span><i class="fa-regular fa-id-card"></i></label>
+      <label class="choice"><input type="checkbox" name="data" value="email"><span class="fake-check"></span><span><b>Электронная почта</b><small>Для получения уведомлений</small></span><i class="fa-regular fa-envelope"></i></label>
+      <label class="choice"><input type="checkbox" name="data" value="phone"><span class="fake-check"></span><span><b>Номер телефона</b><small>Для подтверждения профиля</small></span><i class="fa-solid fa-mobile-screen"></i></label>
+      <label class="choice"><input type="checkbox" name="data" value="location"><span class="fake-check"></span><span><b>Город или адрес</b><small>Для персонализации сервиса</small></span><i class="fa-solid fa-location-dot"></i></label>
+      <label class="choice"><input type="checkbox" name="data" value="birthday"><span class="fake-check"></span><span><b>Дата рождения</b><small>Для заполнения профиля</small></span><i class="fa-regular fa-calendar"></i></label>
+      <label class="choice"><input type="checkbox" name="data" value="interests"><span class="fake-check"></span><span><b>Интересы и увлечения</b><small>Для рекомендаций контента</small></span><i class="fa-regular fa-heart"></i></label>
+    </fieldset>
+    <label class="consent"><input type="checkbox" id="consent" required><span>Продолжить учебную симуляцию.</span></label>
+    <button class="button button-primary submit-button" type="submit">Проверить выбранные категории <i class="fa-solid fa-arrow-right"></i></button>
+    <a class="back-link" href="index.html">Вернуться на главную</a>
+  </form>
+</main>
+<footer class="site-footer page-width"><span>DATA TRAP · ОБРАЗОВАТЕЛЬНЫЙ СИМУЛЯТОР</span><span>Демонстрационная анкета</span></footer>
+<script src="js/analyzer.js"></script>
+</body></html>
